@@ -8,5 +8,16 @@ Paper title : A Study on the Methods to Identify and Classify Cyberbullying in S
 Authors : Kristo Radion Purba, David Asirvatham, Raja Kumar Murugesan<br>
 Conference : 4th International Conference on Advances in Computing, Communication & Automation (ICACCA 2018)<br>
 <br>
+Table structure :<br>
+CREATE TABLE `media_comments` (<br>
+`id` bigint(20) NOT NULL,<br>
+`media_id` bigint(20) NOT NULL,<br>
+`media_shortcode` varchar(155) COLLATE utf8mb4_bin DEFAULT NULL,<br>
+`commenter_id` bigint(20) NOT NULL,<br>
+`comment` mediumtext COLLATE utf8mb4_bin NOT NULL,<br>
+`created_at` int(11) NOT NULL,<br>
+PRIMARY KEY (`id`)<br>
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;<br>
+<br>
 Download the dataset from : <a href="https://1drv.ms/u/s!AnG__8HZE2yo4Ghue-dB9FKiCfPp">https://1drv.ms/u/s!AnG__8HZE2yo4Ghue-dB9FKiCfPp</a><br>
 Reach me at kristoradion@live.com
