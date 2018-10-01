@@ -20,7 +20,6 @@ PRIMARY KEY (`id`)<br>
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;<br>
 <br>
 Description :<br>
-
 id = Comment ID from instagram<br>
 media_id = Media ID from instagram<br>
 media_shortcode = The media shortcode from instagram, you can open the media using https://www.instagram.com/p/SHORTCODE<br>
