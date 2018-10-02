@@ -29,5 +29,5 @@ created_at = UNIX timestamp<br>
 <br>
 Download the dataset from : <a href="https://1drv.ms/u/s!AnG__8HZE2yo4Ghue-dB9FKiCfPp" target=_blank>https://1drv.ms/u/s!AnG__8HZE2yo4Ghue-dB9FKiCfPp</a><br>
 This database is using utf8mb4_bin to preserve the emoticons, to import :<br>
-mysql -u USERNAME -p PASSWORD --default-character-set=utf8mb4 USER_DATABASE < media_comments.sql <br>
+<b>mysql -u USERNAME -p PASSWORD --default-character-set=utf8mb4 USER_DATABASE < media_comments.sql</b><br>
 Reach me at kristoradion@live.com
