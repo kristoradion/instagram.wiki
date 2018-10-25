@@ -27,7 +27,7 @@ commenter_id = User ID, you can open the user page using https://insee.me/u/USER
 comment = Comment content<br>
 created_at = UNIX timestamp<br>
 <br>
-Download the dataset from : <a href="u.kristora.com/instagramdata" target=_blank>u.kristora.com/instagramdata</a><br>
+Download the dataset from : <a href="http://u.kristora.com/instagramdata" target=_blank>u.kristora.com/instagramdata</a><br>
 This database is using utf8mb4_bin to preserve the emoticons, to import :<br>
 <b>mysql -u USERNAME -p PASSWORD --default-character-set=utf8mb4 USER_DATABASE < media_comments.sql</b><br>
 Reach me at kristoradion@live.com
