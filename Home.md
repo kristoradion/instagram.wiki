@@ -1,12 +1,12 @@
 Hi. This Github page is used to share my Instagram dataset work.<br>
 
-----------Instagram Popularity Analysis and Influence Maximization Dataset----------
-Instagram Influence Maximization dataset can be downloaded at :
-http://r.kristora.com
-This is an Instagram social network data for Influence Maximization (IM) task. It was collected from Instagram on April to May 2020, from the followers of 24 private universities in Malaysia, using Instagram API and various third-party Instagram websites. It consists of mostly Malaysian users, with 70,409 nodes/users, 1,007,107 edges/connections (followees and followers).
-
-
-----------Instagram Comments Dataset (2018)----------
+----------Instagram Popularity Analysis and Influence Maximization Dataset----------<br>
+Instagram Influence Maximization dataset can be downloaded at :<br>
+http://r.kristora.com<br>
+This is an Instagram social network data for Influence Maximization (IM) task. It was collected from Instagram on April to May 2020, from the followers of 24 private universities in Malaysia, using Instagram API and various third-party Instagram websites. It consists of mostly Malaysian users, with 70,409 nodes/users, 1,007,107 edges/connections (followees and followers).<br>
+<br>
+<br>
+----------Instagram Comments Dataset (2018)----------<br>
 Instagram Comments dataset in MySQL query format, containing 2,360,584 comments from random media in Instagram, collected in August 2018.<br>
 <br>
 Feel free to use it for any kind of research, e.g. sentiment analysis or other NLP task, BUT strictly please cite my work : <br>
